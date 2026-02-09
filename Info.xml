@@ -4,19 +4,19 @@
     <display-name>Los Pinguinos de Madagascar</display-name>
   </channel>
 
-  <programme start="20240101000000" stop="20350101000000" channel="LosPinguinos2014">
-    <title>Los Pinguinos de Madagascar (2014)</title>
-    <desc>SINOPSIS: Los capitanes Skipper, Kowalski, Rico y Cabo unen fuerzas con la organización de espionaje 'Ráfaga Polar' para detener al malvado Dr. Octavio Salitre. ¡Acción y mucha comedia!</desc>
-    <category>Animación / Comedia</category>
-  </programme>
-
   <channel id="AngryBirds2016">
-    <display-name>Angry Birds: La Película</display-name>
+    <display-name>Angry Birds: La Pelicula</display-name>
   </channel>
 
-  <programme start="20240101000000" stop="20350101000000" channel="AngryBirds2016">
-    <title>Angry Birds: La Película (2016)</title>
-    <desc>SINOPSIS: En una isla poblada por aves felices que no vuelan, el irascible Red, el veloz Chuck y el volátil Bomb intentan descubrir qué traman unos misteriosos cerditos verdes.</desc>
-    <category>Animación / Comedia</category>
+  <programme start="20260101000000" stop="20261231235959" channel="LosPinguinos2014">
+    <title>Los Pinguinos de Madagascar (2014)</title>
+    <desc>SINOPSIS: Skipper, Kowalski, Rico y Cabo deben detener al malvado Dr. Octavio Salitre antes de que acabe con los pinguinos del mundo.</desc>
+    <category>Animacion / Comedia</category>
+  </programme>
+
+  <programme start="20260101000000" stop="20261231235959" channel="AngryBirds2016">
+    <title>Angry Birds: La Pelicula (2016)</title>
+    <desc>SINOPSIS: Red, Chuck y Bomb intentan descubrir que traman unos misteriosos cerditos verdes que han llegado a su isla.</desc>
+    <category>Animacion / Comedia</category>
   </programme>
 </tv>
