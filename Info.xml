@@ -2,24 +2,21 @@
 <tv>
   <channel id="LosPinguinos2014">
     <display-name>Los Pinguinos de Madagascar</display-name>
-    <icon src="https://m.media-amazon.com/images/M/MV5BZDRlYzU1YzMtOWM2NS00ZmFlLWFjZjMtMWViYWRkYzk5YjhkXkEyXkFqcGc@._V1_UX500_.jpg" />
-</channel>
+  </channel>
+
+  <programme start="20240101000000" stop="20350101000000" channel="LosPinguinos2014">
+    <title>Los Pinguinos de Madagascar (2014)</title>
+    <desc>SINOPSIS: Los capitanes Skipper, Kowalski, Rico y Cabo unen fuerzas con la organización de espionaje 'Ráfaga Polar' para detener al malvado Dr. Octavio Salitre. ¡Acción y mucha comedia!</desc>
+    <category>Animación / Comedia</category>
+  </programme>
 
   <channel id="AngryBirds2016">
     <display-name>Angry Birds: La Película</display-name>
-    <icon src="https://image.tmdb.org/t/p/w500/unY6LMT60iHjTWhp1A3V9B7HjF7.jpg" />
   </channel>
 
-  <programme start="20240101000000 +0000" stop="20350101000000 +0000" channel="LosPinguinos2014">
-    <title lang="es">Los Pinguinos de Madagascar (2014)</title>
-    <desc lang="es">SINOPSIS: Skipper, Kowalski, Rico y Cabo deben detener al malvado Dr. Octavio Salitre antes de que acabe con los pingüinos.</desc>
-    <category lang="es">Animación</category>
-  </programme>
-
-  <programme start="20240101000000 +0000" stop="20350101000000 +0000" channel="AngryBirds2016">
-    <title lang="es">Angry Birds: La Película (2016)</title>
-    <desc lang="es">SINOPSIS: En una isla poblada por aves felices que no vuelan, el irascible Red, el veloz Chuck y el volátil Bomb intentan descubrir qué traman unos misteriosos cerditos verdes que han llegado a la isla.</desc>
-    <category lang="es">Animación / Comedia</category>
-    <icon src="https://image.tmdb.org/t/p/w500/unY6LMT60iHjTWhp1A3V9B7HjF7.jpg" />
+  <programme start="20240101000000" stop="20350101000000" channel="AngryBirds2016">
+    <title>Angry Birds: La Película (2016)</title>
+    <desc>SINOPSIS: En una isla poblada por aves felices que no vuelan, el irascible Red, el veloz Chuck y el volátil Bomb intentan descubrir qué traman unos misteriosos cerditos verdes.</desc>
+    <category>Animación / Comedia</category>
   </programme>
 </tv>
